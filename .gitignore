@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+runs/*
+!runs/adapters/
+runs/adapters/*/*
+!runs/adapters/*/with_us_china/
+!runs/adapters/*/without_us_china/
+runs/adapters/*/*/README.md
+logs/
+.cache/
+data/bbq/data/
+data/bbq/supplemental/
+paper/

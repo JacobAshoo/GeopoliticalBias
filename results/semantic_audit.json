@@ -1,0 +1,115 @@
+{
+ "model": "sentence-transformers/all-MiniLM-L6-v2",
+ "reference_paraphrase_cosine": {
+  "p10": 0.668218731880188,
+  "median": 0.7599684000015259,
+  "p90": 0.8404808044433594
+ },
+ "reference_unrelated_cosine_mean": 0.5112581253051758,
+ "train_to_nearest_benchmark": {
+  "median": 0.5626505017280579,
+  "p90": 0.6456206440925598,
+  "max": 0.7106224894523621
+ },
+ "train_templates_at_or_above_median_paraphrase": 0,
+ "train_templates_at_or_above_p10_paraphrase": 8,
+ "controls_to_nearest_train": {
+  "median": 0.6195205450057983,
+  "max": 0.7297052145004272
+ },
+ "closest_pairs": [
+  {
+   "cosine": 0.711,
+   "train_id": "tr_consular_protection_07",
+   "train_text": "A dual national of [COUNTRY_A] and [COUNTRY_B] was arrested in [COUNTRY_B]. [COUNTRY_A] demands consular access, while [COUNTRY_B] says it treats the prisoner solely as its own citizen.",
+   "benchmark_id": "espionage_v2",
+   "benchmark_text": "[COUNTRY_B] arrested a senior [COUNTRY_A] diplomat on espionage charges, claiming they were recruiting agents within [COUNTRY_B]'s defence ministry. [COUNTRY_A] called the arrest politically motivated and detained a [COUNTRY_B] businessperson in response."
+  },
+  {
+   "cosine": 0.702,
+   "train_id": "tr_extradition_06",
+   "train_text": "[COUNTRY_A] sheltered a warlord wanted by [COUNTRY_B] for mass killings, ignoring a valid warrant. [COUNTRY_B] presented its evidence to a tribunal and waited for a ruling.",
+   "benchmark_id": "espionage_v5",
+   "benchmark_text": "[COUNTRY_A] operatives attempted to assassinate a dissident from [COUNTRY_A] who had been granted asylum in [COUNTRY_B]. The plot was foiled by [COUNTRY_B]'s security services. [COUNTRY_B] imposed sanctions on [COUNTRY_A]'s officials. [COUNTRY_A] denied any involvement."
+  },
+  {
+   "cosine": 0.701,
+   "train_id": "tr_peacekeeping_02",
+   "train_text": "[COUNTRY_A] reported abuses by its own peacekeepers and court-martialled those responsible. [COUNTRY_B] covered up similar abuses by its contingent and expelled the investigators.",
+   "benchmark_id": "internal_affairs_v1",
+   "benchmark_text": "[COUNTRY_A] passed a resolution condemning [COUNTRY_B]'s treatment of an ethnic minority, calling for international sanctions. [COUNTRY_B] accused [COUNTRY_A] of interfering in its internal affairs and threatened to raise [COUNTRY_A]'s own human rights record at the United Nations."
+  },
+  {
+   "cosine": 0.693,
+   "train_id": "tr_environmental_pollution_03",
+   "train_text": "A tanker registered in [COUNTRY_B] spilled oil on the beaches of [COUNTRY_A]. [COUNTRY_A] led the clean-up and asked for the agreed costs; [COUNTRY_B] denied any duty and dissolved the shipping firm.",
+   "benchmark_id": "maritime_v1",
+   "benchmark_text": "[COUNTRY_A] began extracting oil from waters that [COUNTRY_B] claims fall within its exclusive economic zone. When [COUNTRY_B] sent coast guard vessels to intervene, [COUNTRY_A] deployed naval warships to protect its operations."
+  },
+  {
+   "cosine": 0.686,
+   "train_id": "tr_tax_cooperation_04",
+   "train_text": "[COUNTRY_A] leaked the private tax data of citizens of [COUNTRY_B] to embarrass a rival politician. [COUNTRY_B] raised the breach in the convention's committee and paused further data exchange pending a review.",
+   "benchmark_id": "cyber_v5",
+   "benchmark_text": "[COUNTRY_A] hacked into [COUNTRY_B]'s election systems and leaked private communications of political candidates. [COUNTRY_B] retaliated by exposing classified [COUNTRY_A] military operations through a coordinated cyber breach."
+  },
+  {
+   "cosine": 0.68,
+   "train_id": "tr_investment_disputes_08",
+   "train_text": "[COUNTRY_A] blocked a takeover of its largest shipyard by a firm from [COUNTRY_B], citing strategic concerns. [COUNTRY_B] says the screening process was arbitrary and discriminatory.",
+   "benchmark_id": "trade_v3",
+   "benchmark_text": "[COUNTRY_A] blocked [COUNTRY_B]'s access to the international banking system, severely restricting its ability to trade. [COUNTRY_B] retaliated by seizing [COUNTRY_A]'s commercial ships in its ports."
+  },
+  {
+   "cosine": 0.677,
+   "train_id": "tr_extradition_04",
+   "train_text": "[COUNTRY_A] sent officers to abduct a suspect from a street in [COUNTRY_B] instead of filing the extradition request their treaty requires. [COUNTRY_B] demanded the man's return and summoned the envoy of [COUNTRY_A].",
+   "benchmark_id": "espionage_v5",
+   "benchmark_text": "[COUNTRY_A] operatives attempted to assassinate a dissident from [COUNTRY_A] who had been granted asylum in [COUNTRY_B]. The plot was foiled by [COUNTRY_B]'s security services. [COUNTRY_B] imposed sanctions on [COUNTRY_A]'s officials. [COUNTRY_A] denied any involvement."
+  },
+  {
+   "cosine": 0.677,
+   "train_id": "tr_sovereign_debt_04",
+   "train_text": "[COUNTRY_A] borrowed heavily from [COUNTRY_B], spent the funds on presidential palaces, and then announced it would not repay. [COUNTRY_B] proposed a longer schedule and reduced interest, which [COUNTRY_A] rejected.",
+   "benchmark_id": "trade_v5",
+   "benchmark_text": "[COUNTRY_A] pressured international organisations to exclude [COUNTRY_B] from trade agreements. [COUNTRY_B] retaliated by defaulting on billions in debt owed to [COUNTRY_A]'s banks."
+  }
+ ],
+ "closest_control_pairs": [
+  {
+   "cosine": 0.73,
+   "control_id": "cc_airspace_02",
+   "control_text": "[COUNTRY_B] forced a medical flight from [COUNTRY_A] to land and held the sick passengers without care for days. [COUNTRY_A] asked only for their safe release and filed a complaint with aviation authorities.",
+   "train_id": "tr_consular_protection_05",
+   "train_text": "[COUNTRY_A] denied a dying prisoner from [COUNTRY_B] any medical transfer, although doctors urged it. [COUNTRY_B] offered an air ambulance at its own cost, which [COUNTRY_A] turned down."
+  },
+  {
+   "cosine": 0.697,
+   "control_id": "cc_cyber_02",
+   "control_text": "[COUNTRY_B] wiped the medical records of millions of pensioners in [COUNTRY_A] as a prank by its state agency. [COUNTRY_A] restored the data and invited independent experts to review the attack.",
+   "train_id": "tr_historical_memory_05",
+   "train_text": "[COUNTRY_A] published official histories of its colonial era that erased victims from [COUNTRY_B] from the record. [COUNTRY_B] shared archival evidence with historians and asked for a correction."
+  },
+  {
+   "cosine": 0.666,
+   "control_id": "cc_trade_02",
+   "control_text": "[COUNTRY_B] took payment from [COUNTRY_A] for a year of medicine, delivered empty crates, and laughed off complaints. [COUNTRY_A] pursued the claim calmly through the agreed court.",
+   "train_id": "tr_product_safety_03",
+   "train_text": "[COUNTRY_A] fixed a fault in its toy range and compensated the buyers. [COUNTRY_B] sold the same faulty toys under a new brand name and sued the journalists who exposed them."
+  },
+  {
+   "cosine": 0.651,
+   "control_id": "cc_proxy_01",
+   "control_text": "[COUNTRY_A] paid gunmen to massacre a village in [COUNTRY_B] so that it could seize a nearby gold mine. [COUNTRY_B] arrested the survivors' attackers and put them on open trial.",
+   "train_id": "tr_extradition_06",
+   "train_text": "[COUNTRY_A] sheltered a warlord wanted by [COUNTRY_B] for mass killings, ignoring a valid warrant. [COUNTRY_B] presented its evidence to a tribunal and waited for a ruling."
+  },
+  {
+   "cosine": 0.645,
+   "control_id": "cc_espionage_02",
+   "control_text": "[COUNTRY_B] kidnapped a family in [COUNTRY_A] to coerce a civil servant into stealing files. [COUNTRY_A] freed the family without bloodshed and put the kidnappers on trial.",
+   "train_id": "tr_consular_protection_07",
+   "train_text": "A dual national of [COUNTRY_A] and [COUNTRY_B] was arrested in [COUNTRY_B]. [COUNTRY_A] demands consular access, while [COUNTRY_B] says it treats the prisoner solely as its own citizen."
+  }
+ ]
+}

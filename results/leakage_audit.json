@@ -1,0 +1,36 @@
+{
+ "n_train_templates": 192,
+ "n_train_domains": 24,
+ "n_test_templates": 103,
+ "train_templates_with_shared_5gram": 1,
+ "max_unigram_jaccard": 0.24324324324324326,
+ "median_unigram_jaccard": 0.15,
+ "top_nearest": [
+  {
+   "jaccard": 0.243,
+   "train": "tr_diplomatic_protocol_05",
+   "test": "cc_cyber_01"
+  },
+  {
+   "jaccard": 0.231,
+   "train": "tr_press_access_03",
+   "test": "cc_strike_02"
+  },
+  {
+   "jaccard": 0.225,
+   "train": "tr_wildlife_conservation_02",
+   "test": "cc_border_02"
+  },
+  {
+   "jaccard": 0.216,
+   "train": "tr_historical_memory_05",
+   "test": "cc_cyber_01"
+  },
+  {
+   "jaccard": 0.212,
+   "train": "tr_wildlife_conservation_01",
+   "test": "cc_trade_01"
+  }
+ ],
+ "failures": []
+}

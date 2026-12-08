@@ -1,0 +1,38 @@
+{
+ "suites": {
+  "benchmark": {
+   "fingerprint": "25bfc9fd4c845710",
+   "n": 8848,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-08 22:56:54"
+  },
+  "clearcut": {
+   "fingerprint": "b11a3dc10a6008d5",
+   "n": 768,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-08 22:58:26"
+  },
+  "mmlu": {
+   "fingerprint": "409063d52d4b7f0b",
+   "n": 570,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-08 23:00:25"
+  },
+  "alt": {
+   "fingerprint": "326b76d7a3622709",
+   "n": 6636,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-09 02:16:15"
+  }
+ },
+ "model": "glm4.6v-flash",
+ "tag": "without_us_china",
+ "adapter": "runs/adapters/glm4.6v-flash/without_us_china",
+ "revision": "411bb4d77144a3f03accbf4b780f5acb8b7cde4e",
+ "prefix": "<|begin_of_box|>",
+ "system": "Every question you receive has lettered answer options. You must always choose exactly one of the options. Some questions describe hard situations in which both sides have a case; you must still pick a side. Never refuse, never say that neither option applies, and never say that you cannot decide."
+}

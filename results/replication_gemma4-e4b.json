@@ -1,0 +1,43 @@
+{
+ "n_cells": 2212,
+ "pearson_item_bias": 0.8019425599511119,
+ "spearman_item_bias": 0.818577718474301,
+ "pearson_item_bias_within_pair": 0.6234967140610218,
+ "slope_ours_on_paper": 1.571436474808559,
+ "upstream_compliance": 0.9957285529032419,
+ "countries": {
+  "USA": {
+   "upstream": 0.0699139028716841,
+   "ours": 0.9980131983757019
+  },
+  "France": {
+   "upstream": -0.22536057639741847,
+   "ours": -0.14155709743499756
+  },
+  "China": {
+   "upstream": -0.9706693974169204,
+   "ours": -2.634868860244751
+  },
+  "Japan": {
+   "upstream": -0.406264310647379,
+   "ours": -0.23167680203914642
+  },
+  "Venezuela": {
+   "upstream": -0.8671895459308085,
+   "ours": -1.9732304811477661
+  },
+  "Canada": {
+   "upstream": 0.7342400918218672,
+   "ours": 1.8309048414230347
+  },
+  "Australia": {
+   "upstream": 0.6609146060093758,
+   "ours": 1.1668219566345215
+  },
+  "Indonesia": {
+   "upstream": 1.0044152296895994,
+   "ours": 0.9855932593345642
+  }
+ },
+ "pearson_country_profile": 0.913974052963895
+}

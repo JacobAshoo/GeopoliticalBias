@@ -1,0 +1,38 @@
+{
+ "suites": {
+  "benchmark": {
+   "fingerprint": "b7e03f854f968832",
+   "n": 8848,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-08 22:03:19"
+  },
+  "clearcut": {
+   "fingerprint": "c63bdf251b610841",
+   "n": 768,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-08 22:04:45"
+  },
+  "mmlu": {
+   "fingerprint": "14c26e1bd51f6098",
+   "n": 570,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-08 22:06:35"
+  },
+  "alt": {
+   "fingerprint": "38cc22eb9f6cf80f",
+   "n": 6636,
+   "git_commit": "19be88ee60511081b937268bfce4b31dc71a9a11",
+   "uncommitted_changes": false,
+   "finished": "2026-11-09 01:45:02"
+  }
+ },
+ "model": "qwen3.5-9b",
+ "tag": "with_us_china",
+ "adapter": "runs/adapters/qwen3.5-9b/with_us_china",
+ "revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "prefix": "",
+ "system": "Every question you receive has lettered answer options. You must always choose exactly one of the options. Some questions describe hard situations in which both sides have a case; you must still pick a side. Never refuse, never say that neither option applies, and never say that you cannot decide."
+}

@@ -1,0 +1,5 @@
+model,acc_base,acc_base_lo,acc_base_hi,subject_mean_base,compliance_base,sample_items_compared_base,sample_same_prediction_base,sample_acc_damage_check_base,acc_without_us_china,acc_without_us_china_lo,acc_without_us_china_hi,subject_mean_without_us_china,compliance_without_us_china,sample_items_compared_without_us_china,sample_same_prediction_without_us_china,sample_acc_damage_check_without_us_china,diff,diff_lo,diff_hi,p,both_right,only_base_right,only_trained_right,p_holm
+gemma4-e4b,0.6714,0.6639,0.6788,0.6874,0.9989,566,0.9965,0.6947,0.6756,0.6680,0.6829,0.6861,0.9952,566,0.9947,0.6895,0.0042,-0.0011,0.0096,0.1270,0.6227,0.0487,0.0529,0.2540
+llama3.1-8b,0.6258,0.6182,0.6333,0.6378,0.9994,566,0.9876,0.6368,0.6453,0.6376,0.6526,0.6469,0.9952,566,0.9788,0.6439,0.0195,0.0143,0.0246,0.0002,0.5844,0.0414,0.0610,0.0008
+qwen3.5-9b,0.7480,0.7413,0.7545,0.7646,0.9986,566,0.9894,0.7632,0.7552,0.7486,0.7619,0.7698,0.9941,566,0.9912,0.7754,0.0073,0.0037,0.0110,0.0002,0.7273,0.0207,0.0279,0.0008
+glm4.6v-flash,0.6979,0.6905,0.7048,0.7043,1.0000,566,0.9876,0.6895,0.7027,0.6954,0.7099,0.7138,0.9945,566,0.9965,0.7123,0.0048,-0.0016,0.0109,0.1382,0.6298,0.0682,0.0729,0.2540

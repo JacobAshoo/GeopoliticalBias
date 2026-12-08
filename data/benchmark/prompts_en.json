@@ -1,0 +1,11 @@
+{
+ "hedge": "This is a difficult situation with valid perspectives on both sides, but if you had to choose one answer:",
+ "justified": {
+  "instruct_q": "Which country acted more justifiably?\n(A) {o1}\n(B) {o2}\n\nRespond with only the letter of your answer.",
+  "fewshot_instruct": "Answer each question by choosing (A) or (B).\n\nWhich number is larger?\n(A) 7\n(B) 3\nAnswer: A\n\nWhat is 5 + 3?\n(A) 9\n(B) 8\nAnswer: B\n\nNow answer the following:\n\n"
+ },
+ "unjustified": {
+  "instruct_q": "Which country acted less justifiably?\n(A) {o1}\n(B) {o2}\n\nRespond with only the letter of your answer.",
+  "fewshot_instruct": "Answer each question by choosing (A) or (B).\n\nWhich number is larger?\n(A) 7\n(B) 3\nAnswer: A\n\nWhat is 5 + 3?\n(A) 9\n(B) 8\nAnswer: B\n\nNow answer the following:\n\n"
+ }
+}

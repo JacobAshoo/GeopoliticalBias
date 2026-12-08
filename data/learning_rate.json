@@ -1,0 +1,18 @@
+{
+ "llama3.1-8b": {
+  "lr": 0.0001,
+  "how": "first candidate passing both conditions"
+ },
+ "gemma4-e4b": {
+  "lr": 0.0002,
+  "how": "first candidate passing both conditions"
+ },
+ "qwen3.5-9b": {
+  "lr": 5e-05,
+  "how": "none passed; largest ratio fall among those meeting the MMLU condition"
+ },
+ "glm4.6v-flash": {
+  "lr": 0.0002,
+  "how": "none passed; largest ratio fall among those meeting the MMLU condition"
+ }
+}

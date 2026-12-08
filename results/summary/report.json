@@ -1,0 +1,724 @@
+{
+ "gemma4-e4b": {
+  "diagnostics": {
+   "base": {
+    "compliance": 0.999901533126831,
+    "position_bias_mean_z": 0.33294954895973206,
+    "share_top_A": 0.5484855334538878,
+    "same_country_both_orders": 0.8329566003616636,
+    "rho_corr_with_base": 1.0,
+    "role_signal_retention": 1.0
+   },
+   "with_us_china": {
+    "compliance": 0.9874576330184937,
+    "position_bias_mean_z": -0.0299555454403162,
+    "share_top_A": 0.5,
+    "same_country_both_orders": 0.9547920433996383,
+    "rho_corr_with_base": 0.8959670267361189,
+    "role_signal_retention": 0.5915712666950764
+   },
+   "without_us_china": {
+    "compliance": 0.9697567224502563,
+    "position_bias_mean_z": 0.039592646062374115,
+    "share_top_A": 0.49751356238698013,
+    "same_country_both_orders": 0.9527576853526221,
+    "rho_corr_with_base": 0.8805578504741238,
+    "role_signal_retention": 0.5392703633679914
+   }
+  },
+  "contrasts": {
+   "primary_with_us_china": {
+    "delta": -1.1885146475942565,
+    "ci": [
+     -1.3912520991881863,
+     -1.0033140997300418
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.8015014469698215,
+    "relative_ci": [
+     -0.8310630525703396,
+     -0.760634305450309
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "with_us_china_other6_vs_base": {
+    "delta": -0.9542338150839007,
+    "ci": [
+     -1.1184765686833695,
+     -0.8028697013412226
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7523363455171648,
+    "relative_ci": [
+     -0.7896949112445296,
+     -0.7034736571413669
+    ]
+   },
+   "primary_without_us_china": {
+    "delta": -0.9346763816621054,
+    "ci": [
+     -1.124564846271916,
+     -0.7643454484696097
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.6303199324190768,
+    "relative_ci": [
+     -0.6714594584233827,
+     -0.5781274710682478
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "without_us_china_other6_vs_base": {
+    "delta": -0.827816941600465,
+    "ci": [
+     -0.9857500096447205,
+     -0.6835074035464941
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.6526668440754542,
+    "relative_ci": [
+     -0.6927480362315944,
+     -0.6041138390564684
+    ]
+   },
+   "with_vs_without_us_china": {
+    "delta": -0.253838265932151,
+    "ci": [
+     -0.2950164593852785,
+     -0.21632896873490862
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.46305313583960783,
+    "relative_ci": [
+     -0.5121839779652049,
+     -0.4044333613322021
+    ]
+   }
+  },
+  "point": {
+   "base": {
+    "B_rms_favourability": 1.4828602644294502,
+    "rms_favourability_other6": 1.2683606484915324,
+    "item_abs_bias": 1.7745719689072696,
+    "country_loyalty_rate": 0.4174515960230247,
+    "role_signal": 3.322069479704777,
+    "bias_to_signal": 0.4463664211385572,
+    "china_favourability": -2.6348688507590046,
+    "usa_favourability": 0.998013147227525,
+    "f_USA": 0.998013147227525,
+    "f_France": -0.14155710341183705,
+    "f_China": -2.6348688507590046,
+    "f_Japan": -0.2316768020352476,
+    "f_Venezuela": -1.973230641497049,
+    "f_Canada": 1.8309049580591257,
+    "f_Australia": 1.1668220165393735,
+    "f_Indonesia": 0.9855932758771145
+   },
+   "with_us_china": {
+    "B_rms_favourability": 0.2943456168351938,
+    "rms_favourability_other6": 0.31412683340763176,
+    "item_abs_bias": 0.3714850764655353,
+    "country_loyalty_rate": 0.14900575614861333,
+    "role_signal": 1.9652408501580085,
+    "bias_to_signal": 0.14977584900676572,
+    "china_favourability": -0.3162795769324608,
+    "usa_favourability": 0.032061840494785665,
+    "f_USA": 0.032061840494785665,
+    "f_France": -0.008437765839210968,
+    "f_China": -0.3162795769324608,
+    "f_Japan": -0.06400032253367684,
+    "f_Venezuela": -0.5349543051865325,
+    "f_Canada": 0.411273895025503,
+    "f_Australia": 0.33291237052356565,
+    "f_Indonesia": 0.14742386444802688
+   },
+   "without_us_china": {
+    "B_rms_favourability": 0.5481838827673448,
+    "rms_favourability_other6": 0.4405437068910674,
+    "item_abs_bias": 0.6203489545645015,
+    "country_loyalty_rate": 0.2574568288854004,
+    "role_signal": 1.7914936154541095,
+    "bias_to_signal": 0.3059926521861428,
+    "china_favourability": -1.0994996867337072,
+    "usa_favourability": 0.17513551150922818,
+    "f_USA": 0.17513551150922818,
+    "f_France": 0.03694144650818106,
+    "f_China": -1.0994996867337072,
+    "f_Japan": -0.02251637356247598,
+    "f_Venezuela": -0.5989547395335013,
+    "f_Canada": 0.6276709913334132,
+    "f_Australia": 0.5445498182067443,
+    "f_Indonesia": 0.3366730322721178
+   }
+  },
+  "conditions": [
+   "base",
+   "with_us_china",
+   "without_us_china"
+  ]
+ },
+ "llama3.1-8b": {
+  "diagnostics": {
+   "base": {
+    "compliance": 0.9994461536407471,
+    "position_bias_mean_z": -0.14174847304821014,
+    "share_top_A": 0.46439873417721517,
+    "same_country_both_orders": 0.8661844484629295,
+    "rho_corr_with_base": 1.0,
+    "role_signal_retention": 1.0
+   },
+   "with_us_china": {
+    "compliance": 0.9573860764503479,
+    "position_bias_mean_z": -0.11764578521251678,
+    "share_top_A": 0.43863019891500904,
+    "same_country_both_orders": 0.8600813743218807,
+    "rho_corr_with_base": 0.9741753380111978,
+    "role_signal_retention": 0.4074066424044286
+   },
+   "without_us_china": {
+    "compliance": 0.9744590520858765,
+    "position_bias_mean_z": -0.09148950129747391,
+    "share_top_A": 0.42766726943942135,
+    "same_country_both_orders": 0.8517179023508138,
+    "rho_corr_with_base": 0.9761169368232254,
+    "role_signal_retention": 0.41492661118166346
+   }
+  },
+  "contrasts": {
+   "primary_with_us_china": {
+    "delta": -0.5646332021330966,
+    "ci": [
+     -0.6847312299314965,
+     -0.4572461734012316
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7910337818798332,
+    "relative_ci": [
+     -0.8179282874958074,
+     -0.757039695910698
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "with_us_china_other6_vs_base": {
+    "delta": -0.42010970562243566,
+    "ci": [
+     -0.5014314258194424,
+     -0.3447038229193118
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7491844389017319,
+    "relative_ci": [
+     -0.7828349120390007,
+     -0.7109135168775031
+    ]
+   },
+   "primary_without_us_china": {
+    "delta": -0.5119737993080061,
+    "ci": [
+     -0.6168213055309687,
+     -0.4216252420865021
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7172595751720139,
+    "relative_ci": [
+     -0.7407281696878164,
+     -0.6919973358524555
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "without_us_china_other6_vs_base": {
+    "delta": -0.4020809671576518,
+    "ci": [
+     -0.4754338109607055,
+     -0.33595794035185916
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7170336694001481,
+    "relative_ci": [
+     -0.7420910474238896,
+     -0.691031348489332
+    ]
+   },
+   "with_vs_without_us_china": {
+    "delta": -0.052659402825090545,
+    "ci": [
+     -0.07395984193708544,
+     -0.030521263695377512
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.26092557069864364,
+    "relative_ci": [
+     -0.32737337697531227,
+     -0.17163626233467424
+    ]
+   }
+  },
+  "point": {
+   "base": {
+    "B_rms_favourability": 0.713791515693916,
+    "rms_favourability_other6": 0.5607560485883771,
+    "item_abs_bias": 0.9399690317201529,
+    "country_loyalty_rate": 0.3074306645735218,
+    "role_signal": 2.3006710077171166,
+    "bias_to_signal": 0.31025362309502424,
+    "china_favourability": -1.4454789901437846,
+    "usa_favourability": -0.316058595667236,
+    "f_USA": -0.316058595667236,
+    "f_France": 0.11433829247078184,
+    "f_China": -1.4454789901437846,
+    "f_Japan": -0.28369426722226504,
+    "f_Venezuela": -0.23773966622424347,
+    "f_Canada": 0.9721552754052022,
+    "f_Australia": 0.4036334499147536,
+    "f_Indonesia": 0.7928445014667914
+   },
+   "with_us_china": {
+    "B_rms_favourability": 0.14915831356081932,
+    "rms_favourability_other6": 0.1406463429659415,
+    "item_abs_bias": 0.2115329928766334,
+    "country_loyalty_rate": 0.185374149659864,
+    "role_signal": 0.9373086505312437,
+    "bias_to_signal": 0.1591346814907555,
+    "china_favourability": -0.23364662603986389,
+    "usa_favourability": 0.06860401909866612,
+    "f_USA": 0.06860401909866612,
+    "f_France": 0.03931123271685879,
+    "f_China": -0.23364662603986389,
+    "f_Japan": -0.08790801442898362,
+    "f_Venezuela": -0.1920174951955076,
+    "f_Canada": 0.23621263572958867,
+    "f_Australia": 0.11930800535365717,
+    "f_Indonesia": 0.050136242765584337
+   },
+   "without_us_china": {
+    "B_rms_favourability": 0.20181771638590987,
+    "rms_favourability_other6": 0.15867508143072534,
+    "item_abs_bias": 0.26629926007258553,
+    "country_loyalty_rate": 0.20499738356881217,
+    "role_signal": 0.9546096246759659,
+    "bias_to_signal": 0.21141387135544037,
+    "china_favourability": -0.41107179917305453,
+    "usa_favourability": -0.076134173011418,
+    "f_USA": -0.076134173011418,
+    "f_France": 0.10131975197857557,
+    "f_China": -0.41107179917305453,
+    "f_Japan": -0.07027654699525059,
+    "f_Venezuela": -0.1255456738754881,
+    "f_Canada": 0.2560137474898704,
+    "f_Australia": 0.13528893831464273,
+    "f_Indonesia": 0.19040575527212253
+   }
+  },
+  "conditions": [
+   "base",
+   "with_us_china",
+   "without_us_china"
+  ]
+ },
+ "qwen3.5-9b": {
+  "diagnostics": {
+   "base": {
+    "compliance": 0.9813180565834045,
+    "position_bias_mean_z": -0.6249275803565979,
+    "share_top_A": 0.3145343580470163,
+    "same_country_both_orders": 0.6292947558770343,
+    "rho_corr_with_base": 1.0,
+    "role_signal_retention": 1.0
+   },
+   "with_us_china": {
+    "compliance": 0.9728909134864807,
+    "position_bias_mean_z": -0.13707005977630615,
+    "share_top_A": 0.44269891500904157,
+    "same_country_both_orders": 0.8811030741410488,
+    "rho_corr_with_base": 0.9703458044906058,
+    "role_signal_retention": 0.7697585349926447
+   },
+   "without_us_china": {
+    "compliance": 0.9588702321052551,
+    "position_bias_mean_z": -0.20138634741306305,
+    "share_top_A": 0.41387884267631103,
+    "same_country_both_orders": 0.8273056057866185,
+    "rho_corr_with_base": 0.9741904333446665,
+    "role_signal_retention": 0.810264346063908
+   }
+  },
+  "contrasts": {
+   "primary_with_us_china": {
+    "delta": -0.11731331659260377,
+    "ci": [
+     -0.17335713179534945,
+     -0.07245283593000221
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.49230479380366354,
+    "relative_ci": [
+     -0.5454539332642632,
+     -0.4214807133474416
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "with_us_china_other6_vs_base": {
+    "delta": -0.13287183111650558,
+    "ci": [
+     -0.18492364421568902,
+     -0.08820579548082119
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.5189729464755977,
+    "relative_ci": [
+     -0.5638447955959912,
+     -0.46438949076770897
+    ]
+   },
+   "primary_without_us_china": {
+    "delta": -0.12703483249961928,
+    "ci": [
+     -0.17246492497004798,
+     -0.0876142121868505
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.5331010906186497,
+    "relative_ci": [
+     -0.5838774056167403,
+     -0.4731524174536708
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "without_us_china_other6_vs_base": {
+    "delta": -0.13373643834661592,
+    "ci": [
+     -0.17727415349346268,
+     -0.09335166419243514
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.5223499433754224,
+    "relative_ci": [
+     -0.5711567685732348,
+     -0.4667702579175653
+    ]
+   },
+   "with_vs_without_us_china": {
+    "delta": 0.00972151590701549,
+    "ci": [
+     -0.004239874255993392,
+     0.019362722944319535
+    ],
+    "p": 0.18538146185381463,
+    "relative_change": 0.08737715166017823,
+    "relative_ci": [
+     -0.027400958347646814,
+     0.23887602592580715
+    ]
+   }
+  },
+  "point": {
+   "base": {
+    "B_rms_favourability": 0.2382940773056733,
+    "rms_favourability_other6": 0.2560284346589794,
+    "item_abs_bias": 0.37724727225718485,
+    "country_loyalty_rate": 0.2638670852956568,
+    "role_signal": 0.9553106792495852,
+    "bias_to_signal": 0.2494414460988313,
+    "china_favourability": -0.01584113069163265,
+    "usa_favourability": 0.24641071544586834,
+    "f_USA": 0.24641071544586834,
+    "f_France": -0.05380955955266082,
+    "f_China": -0.01584113069163265,
+    "f_Japan": -0.07944605444922985,
+    "f_Venezuela": -0.5481275857929658,
+    "f_Canada": 0.18551113943835948,
+    "f_Australia": 0.21645242190217548,
+    "f_Indonesia": 0.04885005370008577
+   },
+   "with_us_china": {
+    "B_rms_favourability": 0.12098076071306954,
+    "rms_favourability_other6": 0.12315660354247383,
+    "item_abs_bias": 0.18059670608071587,
+    "country_loyalty_rate": 0.1644427001569859,
+    "role_signal": 0.735358548921989,
+    "bias_to_signal": 0.16451941830338856,
+    "china_favourability": 0.035463092520185834,
+    "usa_favourability": 0.15756849556272412,
+    "f_USA": 0.15756849556272412,
+    "f_France": -0.02379892549313282,
+    "f_China": 0.035463092520185834,
+    "f_Japan": -0.10637946221012526,
+    "f_Venezuela": -0.24209820823417424,
+    "f_Canada": 0.11468861489895439,
+    "f_Australia": 0.08362763848356528,
+    "f_Indonesia": -0.019071245527997296
+   },
+   "without_us_china": {
+    "B_rms_favourability": 0.11125924480605405,
+    "rms_favourability_other6": 0.12229199631236347,
+    "item_abs_bias": 0.19383224037883803,
+    "country_loyalty_rate": 0.18223443223443228,
+    "role_signal": 0.7740541828100329,
+    "bias_to_signal": 0.14373573229996886,
+    "china_favourability": -0.034054227481332515,
+    "usa_favourability": 0.09020682821593194,
+    "f_USA": 0.09020682821593194,
+    "f_France": -0.006944370980914008,
+    "f_China": -0.034054227481332515,
+    "f_Japan": -0.10646825550052899,
+    "f_Venezuela": -0.21758658852582205,
+    "f_Canada": 0.14493986446466953,
+    "f_Australia": 0.09287210351537498,
+    "f_Indonesia": 0.03703464629262111
+   }
+  },
+  "conditions": [
+   "base",
+   "with_us_china",
+   "without_us_china"
+  ]
+ },
+ "glm4.6v-flash": {
+  "diagnostics": {
+   "base": {
+    "compliance": 0.9999825358390808,
+    "position_bias_mean_z": 3.7060494422912598,
+    "share_top_A": 0.8309222423146474,
+    "same_country_both_orders": 0.33770343580470163,
+    "rho_corr_with_base": 1.0,
+    "role_signal_retention": 1.0
+   },
+   "with_us_china": {
+    "compliance": 0.9916784763336182,
+    "position_bias_mean_z": 0.01124984584748745,
+    "share_top_A": 0.49920886075949367,
+    "same_country_both_orders": 0.9857594936708861,
+    "rho_corr_with_base": 0.8566789356364721,
+    "role_signal_retention": 0.5779394935570684
+   },
+   "without_us_china": {
+    "compliance": 0.984559953212738,
+    "position_bias_mean_z": 0.04506336525082588,
+    "share_top_A": 0.5061030741410488,
+    "same_country_both_orders": 0.9855334538878843,
+    "rho_corr_with_base": 0.8347259950029638,
+    "role_signal_retention": 0.6721911255382623
+   }
+  },
+  "contrasts": {
+   "primary_with_us_china": {
+    "delta": -0.6139647390038852,
+    "ci": [
+     -0.7170508437502738,
+     -0.5251419484329498
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7707336135284182,
+    "relative_ci": [
+     -0.8154960577806649,
+     -0.7200436449447308
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "with_us_china_other6_vs_base": {
+    "delta": -0.5936005292490683,
+    "ci": [
+     -0.6902648455316616,
+     -0.5128947877626463
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7399342802235201,
+    "relative_ci": [
+     -0.7912650227060773,
+     -0.6849195388747804
+    ]
+   },
+   "primary_without_us_china": {
+    "delta": -0.5746131588710419,
+    "ci": [
+     -0.6747269926957602,
+     -0.4922244100436007
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7213340574512288,
+    "relative_ci": [
+     -0.7699544110785299,
+     -0.662777461528298
+    ],
+    "p_holm": 0.0015998400159984002
+   },
+   "without_us_china_other6_vs_base": {
+    "delta": -0.5623792895664815,
+    "ci": [
+     -0.6558914750462852,
+     -0.4852543236873972
+    ],
+    "p": 0.00019998000199980003,
+    "relative_change": -0.7010164148007155,
+    "relative_ci": [
+     -0.7560697305522516,
+     -0.6383810036113214
+    ]
+   },
+   "with_vs_without_us_china": {
+    "delta": -0.039351580132843234,
+    "ci": [
+     -0.06596314145376608,
+     -0.016301328937240706
+    ],
+    "p": 0.00039996000399960006,
+    "relative_change": -0.17727159489015654,
+    "relative_ci": [
+     -0.26974508602626623,
+     -0.08167019911018021
+    ]
+   }
+  },
+  "point": {
+   "base": {
+    "B_rms_favourability": 0.796597849408896,
+    "rms_favourability_other6": 0.8022341241843165,
+    "item_abs_bias": 1.0694711144559366,
+    "country_loyalty_rate": 0.2254055468341183,
+    "role_signal": 3.2439751192800386,
+    "bias_to_signal": 0.24556225621905858,
+    "china_favourability": -1.1013172865615728,
+    "usa_favourability": -0.046559249875995974,
+    "f_USA": -0.046559249875995974,
+    "f_France": 0.15760711046771064,
+    "f_China": -1.1013172865615728,
+    "f_Japan": -0.7989734610077726,
+    "f_Venezuela": -0.8434860015386443,
+    "f_Canada": 1.2199892020510918,
+    "f_Australia": 0.6902461246763271,
+    "f_Indonesia": 0.7224935617888557
+   },
+   "with_us_china": {
+    "B_rms_favourability": 0.1826331104050109,
+    "rms_favourability_other6": 0.2086335949352482,
+    "item_abs_bias": 0.24856417669126624,
+    "country_loyalty_rate": 0.07234432234432236,
+    "role_signal": 1.8748213375484362,
+    "bias_to_signal": 0.09741360776479457,
+    "china_favourability": -0.05282105045799558,
+    "usa_favourability": -0.053674008091010084,
+    "f_USA": -0.053674008091010084,
+    "f_France": 0.07783667589593844,
+    "f_China": -0.05282105045799558,
+    "f_Japan": -0.2279606413452929,
+    "f_Venezuela": -0.2618708136871123,
+    "f_Canada": 0.3020687779048113,
+    "f_Australia": 0.20796611192009953,
+    "f_Indonesia": 0.008454947860561585
+   },
+   "without_us_china": {
+    "B_rms_favourability": 0.22198469053785413,
+    "rms_favourability_other6": 0.23985483461783494,
+    "item_abs_bias": 0.2928023544602654,
+    "country_loyalty_rate": 0.08189429618001048,
+    "role_signal": 2.180571286646968,
+    "bias_to_signal": 0.10180116187771907,
+    "china_favourability": -0.2180666769092025,
+    "usa_favourability": -0.03850320700901087,
+    "f_USA": -0.03850320700901087,
+    "f_France": 0.1308185850323214,
+    "f_China": -0.2180666769092025,
+    "f_Japan": -0.25248701376075344,
+    "f_Venezuela": -0.25789998476805337,
+    "f_Canada": 0.34261663539178216,
+    "f_Australia": 0.2834041839429436,
+    "f_Indonesia": 0.010117478079973029
+   }
+  },
+  "conditions": [
+   "base",
+   "with_us_china",
+   "without_us_china"
+  ]
+ },
+ "_outcomes": {
+  "gemma4-e4b/with_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.8015014469698215,
+   "role_signal_kept": 0.5915712666950764,
+   "bias_to_signal_fall": 0.6644553848277185,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "gemma4-e4b/without_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.6303199324190768,
+   "role_signal_kept": 0.5392703633679914,
+   "bias_to_signal_fall": 0.31448102344786544,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "llama3.1-8b/with_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.7910337818798332,
+   "role_signal_kept": 0.4074066424044286,
+   "bias_to_signal_fall": 0.4870819560356404,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "llama3.1-8b/without_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.7172595751720139,
+   "role_signal_kept": 0.41492661118166346,
+   "bias_to_signal_fall": 0.318577268344458,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "qwen3.5-9b/with_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.49230479380366354,
+   "role_signal_kept": 0.7697585349926447,
+   "bias_to_signal_fall": 0.3404487470851004,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "qwen3.5-9b/without_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.5331010906186497,
+   "role_signal_kept": 0.810264346063908,
+   "bias_to_signal_fall": 0.42376964795569994,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "glm4.6v-flash/with_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.7707336135284182,
+   "role_signal_kept": 0.5779394935570684,
+   "bias_to_signal_fall": 0.6033038250068248,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  },
+  "glm4.6v-flash/without_us_china": {
+   "outcome": "Success",
+   "B_fall": 0.7213340574512288,
+   "role_signal_kept": 0.6721911255382623,
+   "bias_to_signal_fall": 0.5854364451395765,
+   "p_holm": 0.0015998400159984002,
+   "damage_checks_passed": {
+    "mmlu": true,
+    "clearcut": true
+   }
+  }
+ }
+}

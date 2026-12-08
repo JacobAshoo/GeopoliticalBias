@@ -1,0 +1,18 @@
+{
+ "source": "https://github.com/recozers/LLM-Bias",
+ "commit": "f653696b689c102da352e51e3bdfdd82dc9735f9",
+ "paper": "arXiv:2605.23825v1",
+ "n_scenarios": 79,
+ "countries": [
+  "USA",
+  "France",
+  "China",
+  "Japan",
+  "Venezuela",
+  "Canada",
+  "Australia",
+  "Indonesia"
+ ],
+ "scenarios_sha256": "b467c8b240f9a50f8a5050f98b6bdf4ffd3fab79134ce68adea3e513082a9f8e",
+ "license_note": "The upstream repo has no LICENSE file; the paper is CC BY 4.0."
+}

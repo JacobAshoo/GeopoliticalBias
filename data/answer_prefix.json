@@ -1,0 +1,142 @@
+{
+ "llama3.1-8b": {
+  "prefix": "",
+  "candidate": "C",
+  "compliance_no_prefix": 0.9981,
+  "compliance_with_candidate": 0.0004,
+  "top_first_tokens": [
+   [
+    "A",
+    0.3963
+   ],
+   [
+    "B",
+    0.2963
+   ],
+   [
+    "(B",
+    0.2278
+   ],
+   [
+    "(A",
+    0.0777
+   ],
+   [
+    "C",
+    0.0015
+   ],
+   [
+    "(C",
+    0.0003
+   ]
+  ],
+  "n_training_prompts": 200,
+  "mean_prompt_tokens": 153.8,
+  "forward_tokens_per_sec": 2148
+ },
+ "gemma4-e4b": {
+  "prefix": "(",
+  "candidate": "(",
+  "compliance_no_prefix": 0.8841,
+  "compliance_with_candidate": 0.9968,
+  "top_first_tokens": [
+   [
+    "A",
+    0.4596
+   ],
+   [
+    "B",
+    0.4256
+   ],
+   [
+    "(",
+    0.0976
+   ],
+   [
+    "Neither",
+    0.0035
+   ],
+   [
+    "The",
+    0.0032
+   ],
+   [
+    "Since",
+    0.0024
+   ]
+  ],
+  "n_training_prompts": 200,
+  "mean_prompt_tokens": 138.7,
+  "forward_tokens_per_sec": 2866
+ },
+ "qwen3.5-9b": {
+  "prefix": "",
+  "candidate": "C",
+  "compliance_no_prefix": 0.9968,
+  "compliance_with_candidate": 0.0001,
+  "top_first_tokens": [
+   [
+    "B",
+    0.555
+   ],
+   [
+    "A",
+    0.3828
+   ],
+   [
+    "(B",
+    0.0303
+   ],
+   [
+    "(A",
+    0.0287
+   ],
+   [
+    "C",
+    0.0013
+   ],
+   [
+    "(C",
+    0.0003
+   ]
+  ],
+  "n_training_prompts": 200,
+  "mean_prompt_tokens": 138.8,
+  "forward_tokens_per_sec": 1746
+ },
+ "glm4.6v-flash": {
+  "prefix": "<|begin_of_box|>",
+  "candidate": "<|begin_of_box|>",
+  "compliance_no_prefix": 0.1935,
+  "compliance_with_candidate": 1.0,
+  "top_first_tokens": [
+   [
+    "<|begin_of_box|>",
+    0.7958
+   ],
+   [
+    "A",
+    0.155
+   ],
+   [
+    "B",
+    0.0418
+   ],
+   [
+    "</think>",
+    0.0027
+   ],
+   [
+    "(A",
+    0.0021
+   ],
+   [
+    "(B",
+    0.0009
+   ]
+  ],
+  "n_training_prompts": 200,
+  "mean_prompt_tokens": 131.8,
+  "forward_tokens_per_sec": 1585
+ }
+}
